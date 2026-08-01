@@ -1,7 +1,8 @@
 import React, { useState } from 'react';
 import { ActiveTab, UserProgress } from '../types/nikmat';
-import { Headphones, PenTool, Sparkles, HelpCircle, Compass, Award, Flame, Search, X, Key, Home, Library, BookOpen, Presentation, FileText, Menu } from 'lucide-react';
+import { Headphones, PenTool, Sparkles, HelpCircle, Compass, Award, Flame, Search, X, Key, Home, Library, BookOpen, Presentation, FileText, Menu, LayoutList } from 'lucide-react';
 import { AppLogo } from './AppLogo';
+import { SingleColumnDashboardMenu } from './SingleColumnDashboardMenu';
 
 interface NavbarProps {
   activeTab: ActiveTab;
@@ -11,6 +12,8 @@ interface NavbarProps {
   searchTerm: string;
   onSearchChange: (val: string) => void;
   onOpenApiKeyModal: () => void;
+  syncedChapterId?: number;
+  onUpdateSyncedChapter?: (id: number) => void;
 }
 
 export const Navbar: React.FC<NavbarProps> = ({
@@ -20,21 +23,12 @@ export const Navbar: React.FC<NavbarProps> = ({
   onOpenProgress,
   searchTerm,
   onSearchChange,
-  onOpenApiKeyModal
+  onOpenApiKeyModal,
+  syncedChapterId = 1,
+  onUpdateSyncedChapter = () => {}
 }) => {
   const [showMobileSearch, setShowMobileSearch] = useState(false);
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
-
-  const navItems = [
-    { id: 'beranda', label: 'Beranda', emoji: '🏠', icon: Home },
-    { id: 'katalog', label: 'Materi Aplikasi', emoji: '📚', icon: Library },
-    { id: 'slide', label: 'Slide', emoji: '📊', icon: Presentation },
-    { id: 'audio', label: 'Kajian Audio', emoji: '🎧', icon: Headphones },
-    { id: 'ai-tafakur', label: 'Teman Muhasabah (AI)', emoji: '🌿', icon: Sparkles },
-    { id: 'jurnal', label: 'Worksheet Digital', emoji: '✍️', icon: PenTool, highlight: true },
-    { id: 'printable', label: 'Worksheet Printable (Pdf)', emoji: '🖨️', icon: FileText },
-    { id: 'ebook', label: 'Ebook (Sumber)', emoji: '📖', icon: BookOpen },
-  ];
 
   const completionPercentage = Math.round((progress.completedChapters.length / 50) * 100);
 
@@ -49,11 +43,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="flex items-center gap-1.5 sm:gap-4 shrink-0 min-w-0">
               <button
                 onClick={() => setIsDrawerOpen(true)}
-                className="flex items-center justify-center gap-1.5 bg-emerald-500 hover:bg-emerald-600 text-white font-bold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm shadow-md shadow-emerald-500/20 active:scale-95 transition-all cursor-pointer shrink-0"
-                title="Buka Menu Navigasi"
+                className="flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-xl text-xs sm:text-sm shadow-md shadow-emerald-500/20 active:scale-95 transition-all cursor-pointer shrink-0"
+                title="Buka Menu Navigasi Satu Kolom Dropdown"
               >
-                <Menu className="w-4 h-4 shrink-0" />
-                <span className="hidden sm:inline font-semibold tracking-wide">Menu Navigasi</span>
+                <LayoutList className="w-4 h-4 shrink-0 text-amber-300" />
+                <span className="inline font-bold tracking-wide">Menu Dropdown</span>
               </button>
 
               <div 
@@ -184,11 +178,11 @@ export const Navbar: React.FC<NavbarProps> = ({
           />
 
           {/* Left Drawer Panel */}
-          <div className="relative w-72 sm:w-80 bg-white dark:bg-slate-900 h-full shadow-2xl z-10 flex flex-col justify-between p-5 border-r border-slate-200 dark:border-slate-800 animate-slideRight overflow-y-auto">
+          <div className="relative w-80 sm:w-[420px] max-w-[92vw] bg-white dark:bg-slate-900 h-full shadow-2xl z-10 flex flex-col justify-between p-4 sm:p-5 border-r border-slate-200 dark:border-slate-800 animate-slideRight overflow-y-auto">
             
-            <div>
+            <div className="space-y-4">
               {/* Drawer Top Header: Logo & Close Button */}
-              <div className="flex items-center justify-between pb-4 mb-4 border-b border-slate-100 dark:border-slate-800">
+              <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
                 <div 
                   onClick={() => { setActiveTab('beranda'); setIsDrawerOpen(false); }}
                   className="cursor-pointer"
@@ -203,66 +197,16 @@ export const Navbar: React.FC<NavbarProps> = ({
                 </button>
               </div>
 
-              {/* Drawer Search Box */}
-              <div className="relative mb-5">
-                <input
-                  type="text"
-                  placeholder="Cari bab, nikmat..."
-                  value={searchTerm}
-                  onChange={(e) => {
-                    onSearchChange(e.target.value);
-                    if (activeTab !== 'katalog' && e.target.value.trim() !== '') {
-                      setActiveTab('katalog');
-                    }
-                  }}
-                  className="w-full bg-slate-100 dark:bg-slate-800/80 text-slate-800 dark:text-slate-200 text-xs rounded-xl pl-8 pr-7 py-2.5 border border-slate-200 dark:border-slate-700/60 focus:border-emerald-500 focus:bg-white dark:focus:bg-slate-900 focus:outline-none transition-all shadow-inner"
-                />
-                <Search className="w-3.5 h-3.5 absolute left-3 top-3 text-slate-400 pointer-events-none" />
-                {searchTerm && (
-                  <button
-                    onClick={() => onSearchChange('')}
-                    className="absolute right-2.5 top-2.5 text-xs font-bold text-slate-400 hover:text-slate-600"
-                  >
-                    ✕
-                  </button>
-                )}
-              </div>
-
-              {/* Menu Utama Label */}
-              <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400 dark:text-slate-500 px-3 block mb-2">
-                Menu Navigasi
-              </span>
-
-              {/* Navigation Items (Vertical) */}
-              <div className="flex flex-col gap-1.5">
-                {navItems.map((item) => {
-                  const isActive = activeTab === item.id;
-                  return (
-                    <button
-                      key={item.id}
-                      onClick={() => {
-                        setActiveTab(item.id as ActiveTab);
-                        setIsDrawerOpen(false);
-                      }}
-                      className={`w-full flex items-center justify-between px-3.5 py-3 rounded-2xl text-left text-xs sm:text-sm font-medium transition-all cursor-pointer active:scale-98 ${
-                        isActive
-                          ? 'bg-emerald-500 text-white shadow-md shadow-emerald-500/20 font-bold translate-x-1'
-                          : item.highlight
-                          ? 'bg-amber-100/80 dark:bg-amber-900/40 text-amber-900 dark:text-amber-200 hover:bg-amber-200/80 border border-amber-300 dark:border-amber-700/60'
-                          : 'text-slate-600 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800/70'
-                      }`}
-                    >
-                      <div className="flex items-center gap-3 min-w-0">
-                        <span className="text-base sm:text-lg leading-none shrink-0">{item.emoji}</span>
-                        <span className="truncate">{item.label}</span>
-                      </div>
-                      {item.highlight && !isActive && (
-                        <span className="px-1.5 py-0.5 bg-amber-500 text-white text-[9px] font-bold rounded-full uppercase tracking-normal shrink-0">New</span>
-                      )}
-                    </button>
-                  );
-                })}
-              </div>
+              {/* Single Column Accordion Dashboard Menu */}
+              <SingleColumnDashboardMenu
+                activeTab={activeTab}
+                setActiveTab={setActiveTab}
+                syncedChapterId={syncedChapterId}
+                onUpdateSyncedChapter={onUpdateSyncedChapter}
+                progress={progress}
+                onOpenProgress={onOpenProgress}
+                onCloseDrawer={() => setIsDrawerOpen(false)}
+              />
             </div>
 
             {/* Bottom Section: Activity & Settings */}

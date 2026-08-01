@@ -460,6 +460,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Mi'raj-nya orang mukmin, ketenangan saat dahi menyentuh bumi di hadapan Sang Pencipta alam semesta.",
     media: {
       ebook: "https://drive.google.com/file/d/1YW9BCMssjVpV2YtROr92s14P6_Iog_FL/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1D4M-PWTdwCJU1_RJA-z0MPHsUn-1WAJj/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1-rrzwma0DXY0T-lWsot568oVjOWrm_bc/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1j5M1FpHqkM_uTj7p1E6A8BYfIPEPrIZB/view?usp=sharing"
     }
@@ -475,6 +476,7 @@ export const CHAPTERS: Chapter[] = [
     description: "'Ingatlah, hanya dengan mengingati Allah-lah hati menjadi tenteram.' Basahnya lisan dengan pujian kepada-Nya.",
     media: {
       ebook: "https://drive.google.com/file/d/1ApxJlKm9_CpPIjEaiKgrdjiK04LOcWND/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1XVuqQaBzMyp7tBcMlWE37Zwx9j_rG4tj/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1l7uvxM5d3Y4hTIcWL-_dTOpKIald2G8I/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1Jv2x-yzQSxQVQEfMehz6Zh3PLJlzwN8t/view?usp=sharing"
     }
@@ -490,6 +492,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Madrasah spiritual tahunan, pahala yang berlipat ganda, malam Lailatul Qadr, dan indahnya menahan hawa nafsu.",
     media: {
       ebook: "https://drive.google.com/file/d/1nOTchqtOBfBU5kxh77qgvMtxqa7nJnAa/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/13v8TQ-_j63RvUlS92pIoh7-_bfxpBSkB/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1qedcS9kU0-OGCAfXCh0RbHTPI7WFxbqv/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1eDjlU-RlXVpGpF78b2zdb4fCBMdz_7wS/view?usp=sharing"
     }
@@ -505,6 +508,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Membersihkan harta dan jiwa, menumbuhkan empati sosial, dan jaminan berkah dari Allah atas harta yang dibelanjakan.",
     media: {
       ebook: "https://drive.google.com/file/d/1JSjEN6p6zIcAXtg3myb1EecAPffaiuHo/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1CXf4UKvRABaZb9XL8hHfuhx-8Jp-jeCO/view?usp=sharing",
       audio: "https://drive.google.com/file/d/19wKZ4dF5kaO-0vRjCdN6-wAhIAoN2VKk/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1udCyVjQs5IJVK45-2NpFXNHM2pJ0Eb3I/view?usp=sharing"
     }
@@ -520,6 +524,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Rumah-rumah Allah di bumi yang memancarkan cahaya, langkah kaki yang menggugurkan dosa, dan ukhuwah Islamiyah.",
     media: {
       ebook: "https://drive.google.com/file/d/1TMS-0U1kpARcYFSh_IQ6487ut9fMNNY9/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1sd3-VbyU3DoIyuQk9xE4YY970ln8AOp3/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1ZEd1J2l8IfLgZSA4yT81IycXo5xqaeRC/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1ltGbo0E3ClXpWbFiw8V2ezS6bLPiJvQt/view?usp=sharing"
     }
@@ -537,6 +542,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Perhiasan sejati seorang hamba, kejujuran yang membawa ketenangan hati, dan amanah yang menaikkan derajat.",
     media: {
       ebook: "https://drive.google.com/file/d/1xoLANkBB424MRr1AGUIHF8BDhmMyqiix/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1zoUxEOx4TWmWHdcQJ021yR9ovuRUUmVl/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1BiKEpDgqSRegmAwwmOrzxvkLJSPQUInL/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1WomWyanH7RE8yu2_zUsvB5aTf6clxnAM/view?usp=sharing"
     }
@@ -552,6 +558,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Rahasia amalan diterima, tawadhu yang memuliakan, dan qanaah sebagai kekayaan yang tak pernah habis.",
     media: {
       ebook: "https://drive.google.com/file/d/1Pi4aQgtp0ohdlZrSLqXQBZP4a4FYHJJu/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1eHkFdgTiwm1b3sAmV5SaRMlV8SO9WF8i/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1FjYIqCHvt3dkkgVj9nsYqUkYcHwrp3wx/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1eHkFdgTiwm1b3sAmV5SaRMlV8SO9WF8i/view?usp=sharing"
     }
@@ -567,6 +574,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Sakinah yang turun ke dalam kalbu, kematangan dalam merespons konflik, dan kejernihan pikiran dalam bertindak.",
     media: {
       ebook: "https://drive.google.com/file/d/1dQsZgassBPGoFmkyCsyMY8BAV7reLGF0/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1YJ0fsc1kCGnAGMR3_ZYglZS64d7XD1_-/view?usp=sharing",
       audio: "https://drive.google.com/file/d/11AYyHxHWUh38AYnEYQ8x6MxeI1658B0y/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1-fyGJP8DuHI2o9mQZIxcR1j-CwPjIDNy/view?usp=sharing"
     }
@@ -582,6 +590,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Kemenangan terbesar melawan ego sendiri, menahan amarah saat mampu membalas, dan menjaga lisan agar bermanfaat.",
     media: {
       ebook: "https://drive.google.com/file/d/1vRG70AcfqpWtnPGlwcFLA8NTg3a1hdq5/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1nm-qK5te4Be1JRGyEd0OYcxaSXMawG10/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1BemyZZuLPGZPfaGWX7Ses230FEce92nj/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/19zz4UxhElTo4xR8TF6XrmBR5NACaGcDH/view?usp=sharing"
     }
@@ -599,6 +608,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Potensi unik yang dititipkan Allah pada setiap manusia untuk melahirkan inovasi dan kemanfaatan bagi peradaban.",
     media: {
       ebook: "https://drive.google.com/file/d/1F4-51rWNAUX5FO_xWembjiRywL6yKDxD/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1Ktg7CvG05uIKYGOJ6bvlBvGakcf5h7AS/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1V10C1GsEhGXMiCCp_JK-Jgzz5GcZMDGs/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1ymuXF3GpoGugbIh-wxJi2EsuqwGmImDA/view?usp=sharing"
     }
@@ -614,6 +624,7 @@ export const CHAPTERS: Chapter[] = [
     description: "'Sesungguhnya Allah itu Maha Indah dan mencintai keindahan.' Kepekaan rasa untuk menikmati keharmonisan ciptaan-Nya.",
     media: {
       ebook: "https://drive.google.com/file/d/1DMBzO5sU2lOpPmPoI6FogG33HAHleVSD/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1aB2OC-F8cZSvqJnwgov3x-5jIozTVMns/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1RsXo9Tp0eMB6cLX-6M37pBlAFoTBbtYY/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1QkYbrjc6HHpGJALv8ogKDpy1p-EfS9bd/view?usp=sharing"
     }
@@ -629,6 +640,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Malam sebagai pakaian dan tidur sebagai istirahat, keajaiban biologis yang meregenerasi sel fisik dan mental kita.",
     media: {
       ebook: "https://drive.google.com/file/d/1CdWUbVEm44fzGvZLUDNPDv7EMUz3VwgQ/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1s8dbFbh4crf6vAOEdHQg-r9L7vmKaqBp/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1wEPb1gIqDgG22B-xKXiqxIDfFHeoxq--/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1GNERhJy_4201tQ6ngGb7-5ab5tqwFGN8/view?usp=sharing"
     }
@@ -644,6 +656,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Kebersihan sebagian dari iman, wudhu yang menggugurkan kesalahan, dan kenyamanan hidup dalam lingkungan yang tertata rapi.",
     media: {
       ebook: "https://drive.google.com/file/d/1ecidVul-MamW1AS3hVNVB35P8V12WPqr/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1MqtaYxOZs0TAxGokQXzxrD-x6_X6WGN5/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1o0_kJ7YcjWh54LPqo6LL0VMgaKSypPVP/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/15_pq7tpQF_z8WQnQXh1yD1s2eO6ZfmPE/view?usp=sharing"
     }
@@ -659,6 +672,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Setiap penyakit ada obatnya kecuali kematian, dedikasi para dokter dan perawat, serta ikhtiar kesembuhan yang diberkahi.",
     media: {
       ebook: "https://drive.google.com/file/d/16ov6oE35PvoYt_EnsN9-wvb8RmGVqIYD/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1ydsaYUdr3RsuI-qPpxubSYzk9T55zDkx/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1NfVQgXJ7IE7CWzLaWZ6iePfI-gxIFPHD/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1-RS-zOmibo5BeDRIgBzorXxEWKr2w8Eo/view?usp=sharing"
     }
@@ -674,6 +688,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Keseimbangan hidup dalam menyegarkan kembali jiwa yang penat dengan hiburan halal, olahraga, dan tadabbur alam.",
     media: {
       ebook: "https://drive.google.com/file/d/1bvPCjilRjSFKqsUKnHmELtWJgfToRRmg/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1vlP2_hJO4wCUx8DFLP3T-2pctjsjwwMr/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1AXaA6_lAKtO8p9ipo2LVSj09Iuw2binK/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1xwBrdWepIYOM1VYxpDqnZ1HSaXK4UFKU/view?usp=sharing"
     }
@@ -691,6 +706,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Rantai kebaikan dari petugas kebersihan, kurir, sopir, hingga pelayan publik yang memudahkan urusan harian kita.",
     media: {
       ebook: "https://drive.google.com/file/d/1y0LcN4Fb8SQY8G0wJFjsF0xVi5ECOgwh/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1kB3DiqBBO-VSaVGwm98CyYFOUs6orEwE/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1WcMOwscHWwtM-3F4Z74ki4SGcNKZRVR4/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1z0fzXMsMKkfEF8FnvFLAs3xan2OABXQl/view?usp=sharing"
     }
@@ -706,6 +722,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Perniagaan yang diberkahi, kemudahan transaksi ekonomi, dan tersedianya berbagai kebutuhan hidup dengan mudah.",
     media: {
       ebook: "https://drive.google.com/file/d/1_ZjTfcIPYqhPc15HQBHjffHY9Tdiu_za/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1aTaEnkkEMuWTS1xLj4UE26zrC-FPz6M5/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1_ZjTfcIPYqhPc15HQBHjffHY9Tdiu_za/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1kIGUllS5iDLtlbfHxz7MwXI_A4lmPrM0/view?usp=sharing"
     }
@@ -721,6 +738,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Benih yang tumbuh menjadi bulir gandum dan buah-buahan manis, kesuburan tanah, dan berkah hujan dari langit.",
     media: {
       ebook: "https://drive.google.com/file/d/1Ok-0NJNO50RpyB-CsLwmZy0Ygx-mrSyp/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1TmVB0K-PPin0bwWStNF8cAAgYxIT0409/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1LOTtjxpqSea41uIwsg3K5azGBEAmKOUr/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1HyLHWXqwzmVigiF15eqvW7exPPjk5LO7/view?usp=sharing"
     }
@@ -736,6 +754,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Hewan ternak yang memberikan susu murni, daging yang halal, serta kekayaan samudra yang tak terhingga.",
     media: {
       ebook: "https://drive.google.com/file/d/1rFUHFr2bcXA_HwXx_y24vOQ56YkKJb4w/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1RNX37ykAuWAFCUkeEOj6b_X4HJpBXvI1/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1JHQEZbQivacJRHpEQGOm8MriFtWQiRtK/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1EjwaEXpR7GIH8oQrYxhVHxcLuubuiYLs/view?usp=sharing"
     }
@@ -751,6 +770,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Ilmu teknik yang memudahkan pekerjaan berat, efisiensi waktu dengan teknologi mesin, dan inovasi alat bantu manusia.",
     media: {
       ebook: "https://drive.google.com/file/d/1mL7bUgDRLuNI45C7rlJHmFdCe0wTQXOd/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1KmqD0fHSGUb1TaFaXcwsk7LygOA-6wps/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1mOjvHR3pj5w_nKN_Vm9uPIipsutrNvtF/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1GiAyc4F2KxF3yj3hUq-dmtxMzM_wGFKI/view?usp=sharing"
     }
@@ -766,6 +786,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Jalan raya, rumah sakit, jembatan, taman kota, dan fasilitas publik yang dibangun untuk kenyamanan bersama.",
     media: {
       ebook: "https://drive.google.com/file/d/1k4WZm6VDS3826wl9wiNExmBkVtq0o7PT/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1vUEOmpseo3MDMPDVruB2r3DG0vLXhm_t/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1PohlBaNt-XiXiwlffW1RkVm0GL9Q3-Hp/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1TnQhViJXgBD4T6jgOW-4XkevCE2CQy6i/view?usp=sharing"
     }
@@ -783,6 +804,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Kemerdekaan beribadah, keamanan negeri dari peperangan, dan kecintaan pada tanah air sebagai tempat bertumbuh.",
     media: {
       ebook: "https://drive.google.com/file/d/1dXVvREhFDQ3iijhsQmCGqfZ6OA43TPSn/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1XAjjch04T3uKQZoXj-bNp-oa15jIg7ER/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1QGSgCvi6tw0eBgbXr3VkPleOOrioGi5P/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1J-cvbidrA8p2Bh1Kim9gJVnztL27rdt8/view?usp=sharing"
     }
@@ -798,6 +820,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Hukum yang menjaga hak yang lemah, ketertiban sosial yang teratur, dan doa untuk kebaikan para pengambil kebijakan.",
     media: {
       ebook: "https://drive.google.com/file/d/1_ZyR2kdutbgaJs6zAHbKMvmWM0uPNLgj/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1l0pt-0YV8gu9RgCC0osKVvsi6PL-XA3g/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1ARffoDOnFv4lw9urts4LtQZcVrFfli6e/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/17ByYzrIiXFzPoP8hwBb4tiRvsg5jdsxs/view?usp=sharing"
     }
@@ -813,6 +836,7 @@ export const CHAPTERS: Chapter[] = [
     description: "'Kami jadikan kamu berbangsa-bangsa dan bersuku-suku supaya kamu saling mengenal.' Keindahan dalam toleransi.",
     media: {
       ebook: "https://drive.google.com/file/d/1gT0Wp0JdyEsYi-N71AHxvoP1630bDPyh/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1q5STJCpZuoduz77LEziYxtg1GSFlZFss/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1qB1dO7DsQYVoky3X0ak0EL3oo6bidSSX/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1f3sQDcqZ4_dEs-Ep2t7DCAMNBWCbZcJd/view?usp=sharing"
     }
@@ -828,6 +852,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Jejak peradaban orang-orang shalih terdahulu, ibrah dari kejayaan dan keruntuhan, serta warisan nilai luhur.",
     media: {
       ebook: "https://drive.google.com/file/d/1jnf-EqydaSSdqcIISSZawaROonhz_wSG/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/14m1ednYutmzoBqfrvW_jXslpq38ShEti/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1SWiksxD8VOb0rh41CfdNAfnxYrrcBuA5/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1Dva1JPCKZz2cP3Uoivjoglyr2iTqM8kQ/view?usp=sharing"
     }
@@ -845,6 +870,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Setiap tawa dan air mata yang membentuk karakter kita hari ini, memori indah yang menghangatkan masa tua.",
     media: {
       ebook: "https://drive.google.com/file/d/1HGbcu3mW0GxY4hs2x1n9TtvIZz8B0TwC/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1iJ9fveozb-UMKDYAZjBcYTxQSUWKGmjx/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1TH6P0Ggz_5bJEJwMOqy1pWv8PqhwynQ-/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1YAal0XbIUkrk-EMPgSD35YJOwsK5Lmuv/view?usp=sharing"
     }
@@ -860,6 +886,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Kematangan berpikir seiring bertambahnya usia, kelembutan menyikapi perbedaan, dan kedalaman spiritualitas.",
     media: {
       ebook: "https://drive.google.com/file/d/1yvEHlZaNeVEp0wF6UW_Y5N5hFNu4Q533/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1f8CN4k3zFrnnyM-qqIsrAij94Cwe6PcN/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1VPdtGnBtHFldhBjl93ssK-5CTv84MUuj/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1zLFWyjKbX_jy7JYrrH3fwUzzm46QD3Oc/view?usp=sharing"
     }
@@ -875,6 +902,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Anak cucu yang mendoakan, ilmu yang bermanfaat bagi orang sesudah kita, dan amal jariyah yang terus mengalir.",
     media: {
       ebook: "https://drive.google.com/file/d/13Eupgk5gJkQeK60rsCbRGnj5vL-K2dTh/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/1tFoZEE14av27_9sdAxXRVJXMNzHvOVNP/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1V7qFBywV-0iV3f7RZrCyNy4ylfkZ_36o/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/1aEBvOG1J3JUzx4XVeTx1SKRJ0JK2U1We/view?usp=sharing"
     }
@@ -890,6 +918,7 @@ export const CHAPTERS: Chapter[] = [
     description: "Puncak kebahagiaan ketika kita mampu menyadari, mengakui, dan mensyukuri sekecil apapun nikmat dari Allah Ta'ala.",
     media: {
       ebook: "https://drive.google.com/file/d/1O4jpHGlkeWKoXxo9fzAsrlDBVWiCnVvF/view?usp=sharing",
+      slide: "https://drive.google.com/file/d/14wA36OeyK6692Dz1ChqnMq6vHGZTTsPD/view?usp=sharing",
       audio: "https://drive.google.com/file/d/1NBoaewGgF3vPmcrgKelZaDGmLnRSU-9D/view?usp=sharing",
       jurnal: "https://drive.google.com/file/d/15fWK7NZ_eD_doQfonL428BafiDlfUitn/view?usp=sharing"
     }

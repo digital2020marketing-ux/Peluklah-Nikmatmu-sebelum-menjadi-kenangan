@@ -13,12 +13,13 @@ import { DocumentTabView } from './components/DocumentTabView';
 import { ProgressModal } from './components/ProgressModal';
 import { ChapterExplanationModal } from './components/ChapterExplanationModal';
 import { ApiKeyModal } from './components/ApiKeyModal';
+import { MobileBottomNav } from './components/MobileBottomNav';
 import { AppLogo } from './components/AppLogo';
 import { CHAPTERS } from './data/nikmatData';
 import { Moon, Sun, Heart, BookOpen, Sparkles, Headphones, PenTool } from 'lucide-react';
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState<ActiveTab>('beranda');
+  const [activeTab, setActiveTab] = useState<ActiveTab>('katalog');
   const [progress, setProgress] = useState<UserProgress>(getProgress());
   const [journals, setJournals] = useState<JournalEntry[]>(getJournals());
   const [searchTerm, setSearchTerm] = useState('');
@@ -124,10 +125,12 @@ export default function App() {
         searchTerm={searchTerm}
         onSearchChange={setSearchTerm}
         onOpenApiKeyModal={() => setIsApiKeyModalOpen(true)}
+        syncedChapterId={syncedChapterId}
+        onUpdateSyncedChapter={handleUpdateSyncedChapter}
       />
 
       {/* Main Content Area */}
-      <main className="flex-1 min-w-0 pb-16">
+      <main className="flex-1 min-w-0 pb-20 md:pb-8">
         
         {/* Tab 1: Beranda / Hero (Spiritual Sanctuary) */}
         {activeTab === 'beranda' && (
@@ -269,79 +272,27 @@ export default function App() {
 
       </main>
 
-      {/* Floating Theme Toggle & Quick Help Button */}
-      <div className="fixed bottom-6 right-6 z-40 flex flex-col gap-2">
+      {/* Floating Theme Toggle */}
+      <div className="fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-40 flex flex-col gap-2">
         <button
           onClick={() => setIsDarkMode(!isDarkMode)}
-          className="w-12 h-12 rounded-full bg-white dark:bg-slate-800 text-slate-800 dark:text-amber-400 border border-slate-200 dark:border-slate-700 shadow-xl hover:scale-110 transition-all flex items-center justify-center"
+          className="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-white dark:bg-slate-800 text-slate-800 dark:text-amber-400 border border-slate-200 dark:border-slate-700 shadow-xl hover:scale-110 transition-all flex items-center justify-center cursor-pointer active:scale-95"
           title={isDarkMode ? "Ganti ke Mode Terang (Light Mode)" : "Ganti ke Mode Gelap (Dark Mode)"}
         >
           {isDarkMode ? <Sun className="w-5 h-5 fill-amber-400" /> : <Moon className="w-5 h-5 text-slate-700" />}
         </button>
       </div>
 
-      {/* Footer */}
-      <footer className="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-12 px-4 sm:px-6 lg:px-8 text-xs text-slate-500 dark:text-slate-400">
-        <div className="w-full md:w-[90%] max-w-none mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
-          
-          <div className="md:col-span-2">
-            <div className="mb-3">
-              <AppLogo size="md" />
-            </div>
-            <p className="text-slate-500 dark:text-slate-400 leading-relaxed max-w-sm mb-4 font-light">
-              Jurnal Syukur, Tadabbur Al-Qur'an, dan Muhasabah Harian Berbasis Al-Qur'an. Membantu setiap Muslim menyadari nikmat Allah sebelum nikmat itu menjadi kenangan.
-            </p>
-            <div className="flex items-center gap-1.5 text-emerald-600 dark:text-emerald-400 font-semibold italic text-xs">
-              <Heart className="w-3.5 h-3.5 fill-current shrink-0" />
-              <span>Semoga kita dicatat sebagai hamba yang pandai bersyukur (Abdan Syakura). Aamiin.</span>
-            </div>
-          </div>
+      {/* Mobile Ergonomic Bottom Navigation Bar (< md) */}
+      <MobileBottomNav
+        activeTab={activeTab}
+        setActiveTab={setActiveTab}
+        syncedChapterId={syncedChapterId}
+      />
 
-          <div>
-            <h4 className="font-serif font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-3">
-              Navigasi Cepat
-            </h4>
-            <ul className="space-y-2">
-              <li><button onClick={() => setActiveTab('beranda')} className="hover:text-emerald-600 cursor-pointer">1. Beranda</button></li>
-              <li><button onClick={() => setActiveTab('katalog')} className="hover:text-emerald-600 cursor-pointer">2. Materi Aplikasi</button></li>
-              <li><button onClick={() => setActiveTab('slide')} className="hover:text-emerald-600 cursor-pointer">3. Slide</button></li>
-              <li><button onClick={() => setActiveTab('audio')} className="hover:text-emerald-600 cursor-pointer">4. Kajian Audio</button></li>
-              <li><button onClick={() => setActiveTab('ai-tafakur')} className="hover:text-emerald-600 cursor-pointer">5. Teman Muhasabah (AI)</button></li>
-              <li><button onClick={() => setActiveTab('jurnal')} className="hover:text-emerald-600 cursor-pointer">6. Worksheet Digital</button></li>
-              <li><button onClick={() => setActiveTab('printable')} className="hover:text-emerald-600 cursor-pointer">7. Worksheet Printable (Pdf)</button></li>
-              <li><button onClick={() => setActiveTab('ebook')} className="hover:text-emerald-600 cursor-pointer">8. Ebook (Sumber)</button></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4 className="font-serif font-bold text-slate-900 dark:text-white uppercase tracking-wider mb-3">
-              Media Pembelajaran
-            </h4>
-            <ul className="space-y-2">
-              <li><button onClick={() => setActiveTab('ebook')} className="flex items-center gap-1.5 hover:text-emerald-600 cursor-pointer"><BookOpen className="w-3.5 h-3.5 text-emerald-500" /> E-Book PDF Lengkap</button></li>
-              <li><button onClick={() => setActiveTab('audio')} className="flex items-center gap-1.5 hover:text-emerald-600 cursor-pointer"><Headphones className="w-3.5 h-3.5 text-purple-500" /> Audio Pembahasan Bab 1-50</button></li>
-              <li><button onClick={() => setActiveTab('slide')} className="flex items-center gap-1.5 hover:text-emerald-600 cursor-pointer"><Sparkles className="w-3.5 h-3.5 text-blue-500" /> Slide Presentasi Visual</button></li>
-              <li><button onClick={() => setActiveTab('printable')} className="flex items-center gap-1.5 hover:text-emerald-600 cursor-pointer"><Heart className="w-3.5 h-3.5 text-amber-500" /> Worksheet Printable</button></li>
-              <li><button onClick={() => setActiveTab('jurnal')} className="flex items-center gap-1.5 hover:text-emerald-600 cursor-pointer"><PenTool className="w-3.5 h-3.5 text-teal-500" /> Worksheet Digital</button></li>
-            </ul>
-          </div>
-
-        </div>
-
-        <div className="w-full md:w-[90%] max-w-none mx-auto mt-6 p-4 sm:px-8 bg-emerald-500 text-white rounded-2xl flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] uppercase tracking-[0.15em] font-semibold shadow-md shadow-emerald-500/10">
-          <div className="flex items-center gap-6">
-            <span className="opacity-80">© {new Date().getFullYear()} Portal 1000 Nikmat Allah</span>
-            <span className="hidden md:inline opacity-80">Elegance Access Edition</span>
-          </div>
-          <div className="flex items-center gap-6">
-            <span className="flex items-center gap-2"><span className="w-1.5 h-1.5 bg-white rounded-full animate-pulse"></span> Semua Sistem Aktif</span>
-            <div className="flex items-center gap-4 opacity-90">
-              <button onClick={() => setActiveTab('panduan')} className="hover:underline">Pengantar</button>
-              <button onClick={() => setActiveTab('panduan')} className="hover:underline">Panduan</button>
-              <button onClick={() => setActiveTab('panduan')} className="hover:underline">Doa</button>
-            </div>
-          </div>
-        </div>
+      {/* Minimal Footer focusing purely on main content */}
+      <footer className="bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 py-6 px-4 text-center text-xs text-slate-500 dark:text-slate-400">
+        <p>© {new Date().getFullYear()} 1000 Nikmat Allah — Materi Pembelajaran 50 Bab Nikmat Allah</p>
       </footer>
 
       {/* Modals */}
